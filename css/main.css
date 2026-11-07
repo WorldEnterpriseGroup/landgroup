@@ -33,8 +33,6 @@ Version: 		1.2.7
 /*------------------------------------------------------------------
 1. General styles and resets
 -------------------------------------------------------------------*/
-@import url(https://fonts.googleapis.com/css?family=Montserrat:400,700);
-@import url(https://fonts.googleapis.com/css?family=Roboto:400,300,300italic,100italic,100,400italic,500,500italic,700,700italic,900,900italic);
 
 .default-list,
 .cart-list,
@@ -1378,7 +1376,7 @@ blockquote.normal {
 }
 
 #testimonial-home-page {
-	background-image: url('../img/generic/img-05.jpg');
+	background-image: url('../img/generic/img-05.webp');
 }
 
 #banner-homeparallax-default {

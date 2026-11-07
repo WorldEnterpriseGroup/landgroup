@@ -4,6 +4,7 @@
 	src: url('../../../fonts/icomoon/icomoon.eot?pnm0hs#iefix') format('embedded-opentype'), url('../../../fonts/icomoon/icomoon.ttf?pnm0hs') format('truetype'), url('../../../fonts/icomoon/icomoon.woff?pnm0hs') format('woff'), url('../../../fonts/icomoon/icomoon.svg?pnm0hs#icomoon') format('svg');
 	font-weight: normal;
 	font-style: normal;
+	font-display: swap;
 }
 
 [class^='icon-'],
